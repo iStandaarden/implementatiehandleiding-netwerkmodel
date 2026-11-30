@@ -34,11 +34,11 @@ De implementatiehandleiding maakt onderdeel uit van de specificaties van het Net
 
     ---
 
-    In het Informatiemodel iStandaarden liggen de specificaties voor de registers vast. Het model biedt een totaaloverzicht van de lopende releases en ziet u welke releases in ontwikkeling zijn.
-
-    U vindt er ook de informatiemodellen van de iWmo, iJw, iEb en iPgb.
-
-    [lees verder](https://informatiemodel.istandaarden.nl/)
+    In het Informatiemodel iStandaarden liggen de specificaties voor de registers vast. Het model biedt een totaaloverzicht van de lopende releases en van de releases die in ontwikkeling zijn.
+    
+    Het Informatiemodel iStandaarden bevat ook de specificaties voor de berichtenstandaarden iWlz, iWmo, iJw, iEb en iPgb.
+    
+    [lees verder](https://informatiemodel.istandaarden.nl/) 
 
 </div>
 
