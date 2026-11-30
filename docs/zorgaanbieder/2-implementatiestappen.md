@@ -12,7 +12,7 @@ Vergelijk je huidige estafette-implementatie met het netwerkmodel. Pas je softwa
 
 ### 2.2 Aansluiten bij VECOZO
 
-Gebruik van het iWlz-netwerk vereist aansluiting bij VECOZO. De vereisten staan in [Afsprakenstelsel iWlz > Aansluiten bij VECOZO](https://istandaarden.github.io/Afsprakenstelsel-iWlz/current/applicatie/diensten/toetreden/#2-aansluiten-bij-vecozo/) van het artikel Toetreden. Voor het aansluiten heb je onder andere een KvK-nummer, een AGB-code en een ondertekende aansluitovereenkomst (OVK) met VECOZO nodig. Ook moet de zorgorganisatie voldoen aan NEN 7510.
+Gebruik van het iWlz-netwerk vereist aansluiting bij VECOZO. De vereisten staan in [Afsprakenstelsel iWlz > Aansluiten bij VECOZO](https://istandaarden.github.io/Afsprakenstelsel-iWlz/current/applicatie/diensten/toetreden/#2-aansluiten-bij-vecozo) van het artikel Toetreden. Voor het aansluiten heb je onder andere een KvK-nummer, een AGB-code en een ondertekende aansluitovereenkomst (OVK) met VECOZO nodig. Ook moet de zorgorganisatie voldoen aan NEN 7510.
 
 Softwareleveranciers en zorginkoopbemiddelaars hoeven niet zelf NEN 7510-gecertificeerd te zijn en hoeven geen eigen AGB-code aan te leveren; de zorgorganisatie die hun software gebruikt blijft verantwoordelijk.
 
