@@ -15,7 +15,7 @@
     border-bottom: none !important;
   }
 
-  /* Optional: replace it with something more subtle */
+  /* Optioneel: vervang dit door iets subtielers */
   h1 {
     border-bottom: 1px solid #cccccc !important;
     padding-bottom: 0.3em;
@@ -26,26 +26,26 @@
     color: #333333;
   } 
 
-  /* Page setup: size, margins, running headers/footers */
+  /* Pagina-instellingen: formaat, marges, kop- en voetteksten */
   @page {
     size: A4;
     margin: 2cm;
     @bottom-center {
-      content: "Page " counter(page) " of " counter(pages);
+      content: "Pagina " counter(page) " van " counter(pages);
     }
   }
 
-  /* Avoid awkward breaks inside code blocks/tables */
+  /* Voorkom onhandige pagina-afbrekingen in codeblokken en tabellen */
   pre, table, figure {
     page-break-inside: avoid;
   }
 
-  /* Force a new page before each top-level section */
+  /* Begin elke hoofdsectie op een nieuwe pagina */
   h1 {
     page-break-before: always;
   }
 
-  /* Hide site chrome that doesn't make sense in a PDF */
+  /* Verberg sitenavigatie die op papier geen zin heeft */
   .md-header, .md-sidebar, .md-footer, .md-nav {
     display: none !important;
   }
